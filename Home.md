@@ -8,12 +8,12 @@ Pontos destacados:
 * A rodada começa com um período de construção onde não podem sair de suas ilhas
 * Os jogador pode entrar em qualquer time (exceto o com mais jogadores) até o fim do período de construção
 * Jogadores em espera podem voar pelo mapa livremente
-* Sistema de pontuação e níveis
-* O jogador ganha pontos quando cumpri uma tarefa
-* O jogador rouba pontos de outro quando mata
+* Sistema de cash e níveis
+  * O jogador ganha cash quando cumpri uma tarefa
+  * O jogador rouba cash de outro quando mata
 * Critério da rodada
-* Cada time começa com uma pontuação,
-* Eventos durante a rodada mudam a pontuação dos time
-* Quando chegar a zero o time sai da rodada
-* Acaba quando sobrar apenas um time ou quando acaber o tempo de partida
-* Caso acabe o tempo da partida ganha quem tem mais pontos
+  * Cada time começa com uma pontuação,
+  * Eventos durante a rodada mudam a pontuação dos time
+  * Quando chegar a zero o time sai da rodada
+  * Acaba quando sobrar apenas um time ou quando acaber o tempo de partida
+  * Caso acabe o tempo da partida ganha quem tem mais pontos
