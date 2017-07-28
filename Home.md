@@ -1,6 +1,6 @@
 Welcome to the colonus wiki!
 
-* Pontos destacados:
+Pontos destacados:
 * 4 equipes (azul, verde, amarelo e vermelho) ficam nos quatro cantos do mapa
 * O mapa é flutuante
 * Mapa retesado sempre que inicia o jogo
