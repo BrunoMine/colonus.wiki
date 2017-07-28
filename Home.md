@@ -2,6 +2,7 @@ Welcome to the colonus wiki!
 
 Pontos destacados:
 * 4 equipes (azul, verde, amarelo e vermelho) ficam nos quatro cantos do mapa
+* Quando um jogador entra no servidor ele aparece na ilha central e acessa a interface. Podendo inclusive ir para modo espectador
 * O Mapa da rodada
   * Existem mapas diferentes (com temáticas diferentes)
   * Existem vários mapas prontos no mundo, mas as rodadas se passam em um de cada vez
