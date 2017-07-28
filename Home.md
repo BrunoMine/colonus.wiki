@@ -2,8 +2,11 @@ Welcome to the colonus wiki!
 
 Pontos destacados:
 * 4 equipes (azul, verde, amarelo e vermelho) ficam nos quatro cantos do mapa
-* O mapa é flutuante
-* Mapa retesado sempre que inicia o jogo
+* O Mapa da rodada
+  * Existem mapas diferentes (com temáticas diferentes)
+  * Existem vários mapas prontos no mundo, mas as rodadas se passam em um de cada vez
+  * Cada mapa possui as 4 ilhas dos times
+  * Ilha central onde aparecem tesouros aleatoriamente a cada 3 minutos
 * Rodada começa com no mínimo 2 times
 * A rodada começa com um período de construção onde não podem sair de suas ilhas
 * Os jogador pode entrar em qualquer time (exceto o com mais jogadores) até o fim do período de construção
